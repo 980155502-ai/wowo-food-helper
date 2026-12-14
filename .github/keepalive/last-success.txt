@@ -1,4 +1,4 @@
-Last successful database check (UTC): 2026-12-13T13:28:46Z
-Workflow run: https://github.com/980155502-ai/wowo-food-helper/actions/runs/49115491860
+Last successful database check (UTC): 2026-12-14T14:06:33Z
+Workflow run: https://github.com/980155502-ai/wowo-food-helper/actions/runs/49304705240
 Endpoints: vote_counts, shop_comments, free_notes
 Result: all queries returned HTTP 200
